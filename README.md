@@ -8,11 +8,11 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Management+Information+Systems+(MIS);Web+Design+%26+Backend+Systems+Development;Cyber+Security+R%26D+(5G+%2F+IoT)+%26+CTF;Systems+Analysis%2C+Database+Design+%26+Workflows)](https://github.com/caysukran)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Management+Information+Systems+(MIS);Web+Design+%26+Backend+Systems+Development;5G+%2F+IoT+Autonomous+Cyber+Defense+R%26D;Systems+Analysis%2C+Database+Design+%26+Workflows)](https://github.com/caysukran)
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=caysukran&color=0284c7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-  <a href="https://github.com/caysukran?tab=repositories"><img src="https://img.shields.io/badge/FOCUS-MIS%20%26%20CYBER%20SYSTEMS-4F46E5?style=for-the-badge" alt="Focus" /></a>
+  <a href="https://github.com/caysukran?tab=repositories"><img src="https://img.shields.io/badge/FOCUS-MIS%20%C3%97%20WEB%20%C3%97%20CYBER%20R%26D-4F46E5?style=for-the-badge" alt="Focus" /></a>
+  <a href="https://caysukran.github.io/mis-decision-pulse/"><img src="https://img.shields.io/badge/LIVE_APP-DECISION_PULSE-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live App" /></a>
   <a href="mailto:caysukran16@gmail.com"><img src="https://img.shields.io/badge/CONTACT-GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://www.linkedin.com/in/Caysukran"><img src="https://img.shields.io/badge/CONNECT-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
@@ -40,6 +40,30 @@
 
 ---
 
+### 🛡️ Cyber-MIS Command Center & Live Telemetry
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cyber-soc-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/cyber-soc-light.svg" />
+  <img alt="5G/IoT Cyber Defense SOC & MIS Telemetry Console" src="assets/cyber-soc-dark.svg" width="100%" />
+</picture>
+</div>
+
+---
+
+### 🎮 Milestones, Leadership & Active Quests
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/quest-hud-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/quest-hud-light.svg" />
+  <img alt="Milestones & Active R&D Quests HUD" src="assets/quest-hud-dark.svg" width="100%" />
+</picture>
+</div>
+
+---
+
 ### 📊 Competency & Engineering Matrix
 
 <table width="100%">
@@ -55,7 +79,7 @@
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/stack-bars-dark.svg" />
         <source media="(prefers-color-scheme: light)" srcset="assets/stack-bars-light.svg" />
-        <img src="assets/stack-bars-dark.svg" width="100%" alt="Core Engineering & Analytics Stack" />
+        <img src="assets/stack-bars-dark.svg" width="100%" alt="Core Engineering & Cyber Stack" />
       </picture>
     </td>
   </tr>
@@ -97,27 +121,32 @@
 
 ### 🚀 Featured MIS Systems Portfolio
 
-| System / Repository | MIS Domain | Highlights & Architecture |
+| System / Repository | Domain | Highlights & Architecture |
 | :--- | :--- | :--- |
 | **[`mis-decision-pulse`](https://github.com/caysukran/mis-decision-pulse)** | **Decision Support Systems** | Interactive Executive KPI & What-If Scenario Simulator with live revenue forecasting, regional margin heatmaps, and CSV reporting. **[🌐 Live Dashboard](https://caysukran.github.io/mis-decision-pulse/)** |
-| **[`smart-voucher-engine`](https://github.com/caysukran/smart-voucher-engine)** | **Enterprise Backend & Rules** | TypeScript rule engine enforcing daily/weekly quotas, meal-window constraints, TOTP/QR token verification, and atomic anti-double-spend transactions. |
+| **[`smart-voucher-engine`](https://github.com/caysukran/smart-voucher-engine)** | **Enterprise Backend & Rules** | TypeScript rule engine enforcing daily/weekly quotas, meal-window constraints, rotating QR token verification, and atomic anti-double-spend transactions. |
 | **[`customer-churn-analytics`](https://github.com/caysukran/customer-churn-analytics)** | **Data Analytics & SQL** | End-to-end customer retention pipeline: Star-Schema SQL warehouse queries, RFM segmentation, churn probability scoring, and retention ROI calculator. |
 | **[`erp-inventory-flow`](https://github.com/caysukran/erp-inventory-flow)** | **ERP, Supply Chain & UML** | SME inventory & procurement engine implementing EOQ (Economic Order Quantity), ABC Pareto classification, safety-stock alerts, and full UML/ERD blueprints. |
 
----
+<details>
+<summary><b>⚡ Click to Expand — End-to-End MIS & Cyber Engineering Workflow</b></summary>
+<br/>
 
-### 📈 Contribution Activity
+```mermaid
+flowchart LR
+    A["📐 Process & DB Design<br/>(UML · ERD · Figma · draw.io)"] --> B["⚙️ Web & Backend Core<br/>(PHP · MySQL · TS · APIs)"]
+    B --> C["🛡️ Zero-Trust & 5G/IoT Defense<br/>(Autonomous Threat Mitigation)"]
+    B --> D["📊 Decision Intelligence<br/>(RFM · EOQ · What-If DSS)"]
+```
+
+</details>
+
+<br/>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/caysukran/caysukran/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/caysukran/caysukran/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/caysukran/caysukran/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/pulse-footer-light.svg" />
+    <img alt="Animated Footer Wave" src="assets/pulse-footer-dark.svg" width="100%" />
   </picture>
-</div>
-
----
-
-<div align="center">
-  <sub>Designed & engineered with an MIS systems mindset · <b>Şükran Çay (@caysukran)</b></sub>
 </div>
