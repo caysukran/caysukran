@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="Developer Quests &amp; Milestones HUD">
+  <defs>
+    <linearGradient id="xp1L" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#0284C7"/><stop offset="100%" stop-color="#4F46E5"/></linearGradient>
+    <linearGradient id="xp2L" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#DB2777"/></linearGradient>
+    <linearGradient id="xp3L" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#059669"/><stop offset="100%" stop-color="#0284C7"/></linearGradient>
+  </defs>
+  <style>
+    .sec { font: 800 13.5px 'Segoe UI', sans-serif; fill: #0F172A; letter-spacing: 0.4px; }
+    .sub { font: 500 11px 'Segoe UI', sans-serif; fill: #64748B; }
+    .b-title { font: 700 12px 'Segoe UI', sans-serif; fill: #0F172A; }
+    .b-desc { font: 500 10.5px 'Segoe UI', sans-serif; fill: #475569; }
+    .q-lbl { font: 600 11.5px 'Segoe UI', sans-serif; fill: #1E293B; }
+    .q-tag { font: 700 10px 'Consolas', monospace; }
+  </style>
+
+  <rect width="960" height="220" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <text x="24" y="30" class="sec">🏆 Unlocked Milestones &amp; Leadership</text>
+  <text x="24" y="47" class="sub">Academic R&amp;D · Community Founding · Enterprise Systems</text>
+
+  <g transform="translate(24, 62)">
+    <rect width="212" height="64" rx="12" fill="#F8FAFC" stroke="#D97706" stroke-opacity="0.4"/>
+    <circle cx="28" cy="32" r="16" fill="#FEF3C7"/>
+    <text x="28" y="37" text-anchor="middle" font-size="16">🔬</text>
+    <text x="54" y="27" class="b-title">TÜBİTAK 2209-A</text>
+    <text x="54" y="44" class="b-desc">5G/IoT Cyber Defense R&amp;D</text>
+  </g>
+
+  <g transform="translate(248, 62)">
+    <rect width="212" height="64" rx="12" fill="#F8FAFC" stroke="#0284C7" stroke-opacity="0.4"/>
+    <circle cx="28" cy="32" r="16" fill="#E0F2FE"/>
+    <text x="28" y="37" text-anchor="middle" font-size="16">👑</text>
+    <text x="54" y="27" class="b-title">Founding President</text>
+    <text x="54" y="44" class="b-desc">HMKÜ Cyber Networks</text>
+  </g>
+
+  <g transform="translate(24, 138)">
+    <rect width="212" height="64" rx="12" fill="#F8FAFC" stroke="#7C3AED" stroke-opacity="0.4"/>
+    <circle cx="28" cy="32" r="16" fill="#F3E8FF"/>
+    <text x="28" y="37" text-anchor="middle" font-size="16">⚡</text>
+    <text x="54" y="27" class="b-title">B2B &amp; Rule Architect</text>
+    <text x="54" y="44" class="b-desc">Stock, Ledger &amp; Quota Apps</text>
+  </g>
+
+  <g transform="translate(248, 138)">
+    <rect width="212" height="64" rx="12" fill="#F8FAFC" stroke="#059669" stroke-opacity="0.4"/>
+    <circle cx="28" cy="32" r="16" fill="#D1FAE5"/>
+    <text x="28" y="37" text-anchor="middle" font-size="16">🧩</text>
+    <text x="54" y="27" class="b-title">Dual-Degree Synergy</text>
+    <text x="54" y="44" class="b-desc">MIS + Web Design &amp; Coding</text>
+  </g>
+
+  <line x1="484" y1="22" x2="484" y2="198" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <text x="508" y="30" class="sec">🎮 Active R&amp;D Quests &amp; Craft</text>
+  <text x="508" y="47" class="sub">Current Mission Log &amp; Continuous Skill Progression</text>
+
+  <g transform="translate(508, 68)">
+    <text x="0" y="12" class="q-lbl">🛡️ Autonomous 5G/IoT Threat Simulation</text>
+    <text x="428" y="12" text-anchor="end" class="q-tag" fill="#0284C7">ACTIVE QUEST · 88%</text>
+    <rect x="0" y="20" width="428" height="10" rx="5" fill="#E2E8F0"/>
+    <rect x="0" y="20" width="376" height="10" rx="5" fill="url(#xp1L)"/>
+  </g>
+
+  <g transform="translate(508, 118)">
+    <text x="0" y="12" class="q-lbl">⚙️ Full-Stack B2B &amp; Decision Systems</text>
+    <text x="428" y="12" text-anchor="end" class="q-tag" fill="#DB2777">PRODUCTION · 92%</text>
+    <rect x="0" y="20" width="428" height="10" rx="5" fill="#E2E8F0"/>
+    <rect x="0" y="20" width="394" height="10" rx="5" fill="url(#xp2L)"/>
+  </g>
+
+  <g transform="translate(508, 168)">
+    <text x="0" y="12" class="q-lbl">☁️ CTF Challenges &amp; Cloud Security Ops</text>
+    <text x="428" y="12" text-anchor="end" class="q-tag" fill="#059669">LEVELING UP · 84%</text>
+    <rect x="0" y="20" width="428" height="10" rx="5" fill="#E2E8F0"/>
+    <rect x="0" y="20" width="360" height="10" rx="5" fill="url(#xp3L)"/>
+  </g>
+</svg>

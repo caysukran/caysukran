@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="960" height="310" role="img" aria-label="5G IoT Cyber Defense SOC &amp; MIS Telemetry Console">
+  <defs>
+    <linearGradient id="socBgL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="sweepGradL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="socGridL" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .hdr { font: 700 12px 'Consolas', 'Courier New', monospace; fill: #475569; letter-spacing: 1px; }
+    .term-cmd { font: 700 13px 'Consolas', 'Courier New', monospace; fill: #0284C7; }
+    .term-ok { font: 600 12.2px 'Consolas', 'Courier New', monospace; fill: #1E293B; }
+    .term-tag-g { font: 700 12px 'Consolas', 'Courier New', monospace; fill: #059669; }
+    .term-tag-c { font: 700 12px 'Consolas', 'Courier New', monospace; fill: #0284C7; }
+    .term-tag-p { font: 700 12px 'Consolas', 'Courier New', monospace; fill: #7C3AED; }
+    .term-tag-y { font: 700 12px 'Consolas', 'Courier New', monospace; fill: #D97706; }
+    .radar-lbl { font: 700 10px 'Consolas', 'Courier New', monospace; }
+    .stat-num { font: 800 16px 'Segoe UI', sans-serif; }
+    .stat-cap { font: 700 9.5px 'Segoe UI', sans-serif; fill: #64748B; letter-spacing: 0.8px; }
+  </style>
+
+  <rect width="960" height="310" rx="18" fill="url(#socBgL)"/>
+  <rect width="960" height="310" rx="18" fill="url(#socGridL)"/>
+  <rect x="1" y="1" width="958" height="308" rx="17" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <rect x="1" y="1" width="958" height="38" rx="17" fill="#E2E8F0"/>
+  <rect x="1" y="24" width="958" height="15" fill="#E2E8F0"/>
+  <line x1="1" y1="39" x2="959" y2="39" stroke="#CBD5E1" stroke-width="1.2"/>
+  <circle cx="24" cy="20" r="5.5" fill="#EF4444"/>
+  <circle cx="42" cy="20" r="5.5" fill="#F59E0B"/>
+  <circle cx="60" cy="20" r="5.5" fill="#10B981"/>
+  <text x="84" y="24" class="hdr">CYBER-MIS COMMAND CENTER // 5G-IoT AUTONOMOUS DEFENSE &amp; SYSTEM TELEMETRY</text>
+  <circle cx="852" cy="20" r="4" fill="#059669">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="863" y="24" class="term-tag-g" style="font-size:11px;">LIVE SOC</text>
+
+  <rect x="22" y="54" width="286" height="236" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="38" y="76" class="stat-cap" style="fill:#0284C7;">5G / IoT AUTONOMOUS RADAR</text>
+
+  <circle cx="165" cy="178" r="88" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2"/>
+  <circle cx="165" cy="178" r="64" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="165" cy="178" r="40" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="165" cy="178" r="16" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="77" y1="178" x2="253" y2="178" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="165" y1="90" x2="165" y2="266" stroke="#CBD5E1" stroke-width="1"/>
+
+  <g>
+    <path d="M 165 178 L 165 90 A 88 88 0 0 1 241 134 Z" fill="url(#sweepGradL)"/>
+    <line x1="165" y1="178" x2="165" y2="90" stroke="#0284C7" stroke-width="2"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 165 178" to="360 165 178" dur="4.5s" repeatCount="indefinite"/>
+  </g>
+
+  <circle cx="205" cy="132" r="4" fill="#059669"/>
+  <text x="214" y="135" class="radar-lbl" fill="#059669">5G-gNB</text>
+  <circle cx="118" cy="148" r="4" fill="#0284C7"/>
+  <text x="86" y="139" class="radar-lbl" fill="#0284C7">IoT-Edge</text>
+  <circle cx="212" cy="212" r="4" fill="#D97706"/>
+  <circle cx="212" cy="212" r="4" fill="none" stroke="#D97706" stroke-width="1.5">
+    <animate attributeName="r" values="4;14" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="174" y="232" class="radar-lbl" fill="#D97706">IDS-Shield</text>
+  <circle cx="132" cy="218" r="4" fill="#7C3AED"/>
+  <text x="95" y="234" class="radar-lbl" fill="#7C3AED">SQL-Core</text>
+  <circle cx="165" cy="178" r="4" fill="#0F172A"/>
+
+  <rect x="324" y="54" width="614" height="166" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="344" y="81" class="term-cmd">sukran@mis-cyber-lab:~$ <tspan style="fill:#0F172A;">./status --all-systems</tspan></text>
+  <text x="344" y="108" class="term-tag-g">[✓] TÜBİTAK 2209-A R&amp;D</text>
+  <text x="530" y="108" class="term-ok">5G/IoT Autonomous Cyber Defense Sim · <tspan class="term-tag-c">ACTIVE</tspan></text>
+  <text x="344" y="132" class="term-tag-p">[★] Community Lead</text>
+  <text x="530" y="132" class="term-ok">HMKÜ Cyber Networks Community · <tspan class="term-tag-y">FOUNDER</tspan></text>
+  <text x="344" y="156" class="term-tag-c">[⚙] Applied Web/MIS</text>
+  <text x="530" y="156" class="term-ok">B2B Stock/Ledger, HR Requests &amp; Rule APIs</text>
+  <text x="344" y="180" class="term-tag-y">[📐] Systems Design</text>
+  <text x="530" y="180" class="term-ok">Relational SQL, Process Flows, Figma &amp; draw.io</text>
+  <text x="344" y="204" class="term-cmd">sukran@mis-cyber-lab:~$ <tspan style="fill:#059669;">ready_for_impact</tspan></text>
+  <rect x="615" y="192" width="8" height="14" fill="#0284C7">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+  <g transform="translate(324, 232)">
+    <rect x="0" y="0" width="194" height="58" rx="12" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.4"/>
+    <text x="16" y="21" class="stat-cap">DEFENSE LATENCY</text>
+    <text x="16" y="44" class="stat-num" fill="#0284C7">&lt; 12ms <tspan style="font-size:11px; fill:#64748B; font-weight:600;">Auto-Response</tspan></text>
+
+    <rect x="210" y="0" width="194" height="58" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-opacity="0.4"/>
+    <text x="226" y="21" class="stat-cap">ARCHITECTURE SCOPE</text>
+    <text x="226" y="44" class="stat-num" fill="#7C3AED">End-to-End <tspan style="font-size:11px; fill:#64748B; font-weight:600;">DB → UI</tspan></text>
+
+    <rect x="420" y="0" width="194" height="58" rx="12" fill="#FFFFFF" stroke="#059669" stroke-opacity="0.4"/>
+    <text x="436" y="21" class="stat-cap">SYSTEM INTEGRITY</text>
+    <text x="436" y="44" class="stat-num" fill="#059669">ACID &amp; Zero-Trust</text>
+  </g>
+</svg>
