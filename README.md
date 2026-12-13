@@ -8,7 +8,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Management+Information+Systems+(MIS);Web+Design+%26+Backend+Systems+Development;Decision+Support+Systems+%26+BI+Analytics;Cyber+Security+R%26D+(5G+%2F+IoT)+%26+Systems+Analysis)](https://github.com/caysukran)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Management+Information+Systems+(MIS);Web+Design+%26+Backend+Systems+Development;Cyber+Security+R%26D+(5G+%2F+IoT)+%26+CTF;Systems+Analysis%2C+Database+Design+%26+Workflows)](https://github.com/caysukran)
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=caysukran&color=0284c7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
@@ -21,12 +21,12 @@
 
 ---
 
-### 👩‍💻 Hakkımda
+### 👩‍💻 About Me
 
-- 🎓 **Yönetim Bilişim Sistemleri** ve **Web Tasarımı & Kodlama** öğrencisi; iş akışları, web/arka uç uygulamaları, karar destek sistemleri ve siber güvenlik alanlarında aktif üretim yapıyorum.
-- ⚙️ **Uygulamalı Sistem Geliştirme:** B2B toptan stok/cari yönetimi, personel/talep takibi ve veri analizi odaklı web projeleri geliştiriyorum (`PHP`, `MySQL`, `JavaScript`, `XAMPP`, `GitHub`).
-- 🛡️ **Siber Güvenlik & Ar-Ge:** **HMKÜ Siber Ağlar Topluluğu** kurucu başkanı olarak topluluk çalışmaları yürütüyor; **TÜBİTAK 2209-A** projemde 5G/IoT odaklı otonom siber savunma simülasyonu geliştiriyor ve CTF/bulut güvenliği pratikleri yapıyorum.
-- 📐 **Analiz & Tasarım:** İlişkisel veritabanı kurgusu, süreç modelleme, arayüz/diyagram tasarımı (`Figma`, `draw.io`) ve proje/topluluk koordinasyonu ile teknik ve yönetsel bakışı birleştiriyorum.
+- 🎓 **Management Information Systems (MIS)** and **Web Design & Coding** student actively building across business workflows, web/backend applications, decision support systems, and cyber security.
+- ⚙️ **Applied Systems Development:** Developing web applications focused on B2B wholesale inventory/ledger management, staff/request tracking, and data analytics (`PHP`, `MySQL`, `JavaScript`, `XAMPP`, `GitHub`).
+- 🛡️ **Cyber Security & R&D:** Leading community initiatives as Founding President of the **HMKÜ Cyber Networks Community**; developing a 5G/IoT-focused autonomous cyber defense simulation under a **TÜBİTAK 2209-A** research project while practicing CTF challenges and cloud security.
+- 📐 **Analysis & Design:** Combining technical execution and managerial perspective through relational database design, business process modeling, UI/diagramming (`Figma`, `draw.io`), and project/community coordination.
 
 <br/>
 
@@ -75,13 +75,12 @@
   <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
 </p>
 
-**Data, BI & Databases**
+**Data & Databases**
 <p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Prisma_ORM-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/BI_%26_DSS-7C3AED?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="BI & DSS" />
+  <img src="https://img.shields.io/badge/SQL_Analytics-005C84?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL Analytics" />
 </p>
 
 **Systems Analysis, UI Design & Cyber Security**
@@ -100,9 +99,9 @@
 
 | System / Repository | MIS Domain | Highlights & Architecture |
 | :--- | :--- | :--- |
-| **[`mis-decision-pulse`](https://github.com/caysukran/mis-decision-pulse)** | **Decision Support & BI (KDS)** | Interactive Executive KPI & What-If Scenario Simulator with live revenue forecasting, regional margin heatmaps, and CSV reporting. **[🌐 Live Dashboard](https://caysukran.github.io/mis-decision-pulse/)** |
+| **[`mis-decision-pulse`](https://github.com/caysukran/mis-decision-pulse)** | **Decision Support Systems** | Interactive Executive KPI & What-If Scenario Simulator with live revenue forecasting, regional margin heatmaps, and CSV reporting. **[🌐 Live Dashboard](https://caysukran.github.io/mis-decision-pulse/)** |
 | **[`smart-voucher-engine`](https://github.com/caysukran/smart-voucher-engine)** | **Enterprise Backend & Rules** | TypeScript rule engine enforcing daily/weekly quotas, meal-window constraints, TOTP/QR token verification, and atomic anti-double-spend transactions. |
-| **[`customer-churn-analytics`](https://github.com/caysukran/customer-churn-analytics)** | **Data Science & SQL Warehouse** | End-to-end customer retention pipeline: Star-Schema SQL warehouse queries, RFM segmentation, churn probability scoring, and retention ROI calculator. |
+| **[`customer-churn-analytics`](https://github.com/caysukran/customer-churn-analytics)** | **Data Analytics & SQL** | End-to-end customer retention pipeline: Star-Schema SQL warehouse queries, RFM segmentation, churn probability scoring, and retention ROI calculator. |
 | **[`erp-inventory-flow`](https://github.com/caysukran/erp-inventory-flow)** | **ERP, Supply Chain & UML** | SME inventory & procurement engine implementing EOQ (Economic Order Quantity), ABC Pareto classification, safety-stock alerts, and full UML/ERD blueprints. |
 
 ---
