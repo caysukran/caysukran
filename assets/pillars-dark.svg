@@ -6,43 +6,39 @@
   </style>
   <rect width="960" height="155" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
 
-  <!-- Card 1 -->
   <g transform="translate(18, 18)">
     <rect width="218" height="119" rx="12" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.35"/>
-    <text x="16" y="26" class="k" fill="#38BDF8">PILLAR 01 · BACKEND RULES</text>
-    <text x="16" y="50" class="h">Atomic Business Engines</text>
-    <text x="16" y="72" class="p">Quota rules, anti-double-spend</text>
-    <text x="16" y="89" class="p">transactions &amp; clean REST APIs</text>
-    <text x="16" y="108" class="k" fill="#64748B">TYPESCRIPT · PRISMA · SQL</text>
+    <text x="16" y="26" class="k" fill="#38BDF8">PILLAR 01 · WEB &amp; BACKEND</text>
+    <text x="16" y="50" class="h">Applied Business Systems</text>
+    <text x="16" y="72" class="p">B2B inventory/ledger, request</text>
+    <text x="16" y="89" class="p">tracking &amp; rule engines</text>
+    <text x="16" y="108" class="k" fill="#64748B">PHP · MYSQL · JS · TYPESCRIPT</text>
   </g>
 
-  <!-- Card 2 -->
   <g transform="translate(253, 18)">
     <rect width="218" height="119" rx="12" fill="#161B22" stroke="#818CF8" stroke-opacity="0.35"/>
-    <text x="16" y="26" class="k" fill="#818CF8">PILLAR 02 · DECISION SUPPORT</text>
-    <text x="16" y="50" class="h">Executive BI &amp; KPI Pulse</text>
-    <text x="16" y="72" class="p">Real-time executive dashboards,</text>
-    <text x="16" y="89" class="p">what-if simulations &amp; alerts</text>
-    <text x="16" y="108" class="k" fill="#64748B">DSS · BI · DATA VISUALIZATION</text>
+    <text x="16" y="26" class="k" fill="#818CF8">PILLAR 02 · CYBER R&amp;D</text>
+    <text x="16" y="50" class="h">5G/IoT Autonomous Defense</text>
+    <text x="16" y="72" class="p">TÜBİTAK 2209-A cyber simulation,</text>
+    <text x="16" y="89" class="p">CTF &amp; cloud security practices</text>
+    <text x="16" y="108" class="k" fill="#64748B">5G/IOT · CTF · CLOUD SECURITY</text>
   </g>
 
-  <!-- Card 3 -->
   <g transform="translate(488, 18)">
     <rect width="218" height="119" rx="12" fill="#161B22" stroke="#C084FC" stroke-opacity="0.35"/>
     <text x="16" y="26" class="k" fill="#C084FC">PILLAR 03 · DATA ANALYTICS</text>
-    <text x="16" y="50" class="h">Churn &amp; RFM Intelligence</text>
+    <text x="16" y="50" class="h">Decision &amp; RFM Analytics</text>
     <text x="16" y="72" class="p">Customer retention scoring, SQL</text>
-    <text x="16" y="89" class="p">warehousing &amp; ROI modeling</text>
-    <text x="16" y="108" class="k" fill="#64748B">PYTHON · SQL · COHORT / RFM</text>
+    <text x="16" y="89" class="p">modeling &amp; what-if simulations</text>
+    <text x="16" y="108" class="k" fill="#64748B">PYTHON · SQL · DATA ANALYSIS</text>
   </g>
 
-  <!-- Card 4 -->
   <g transform="translate(723, 18)">
     <rect width="218" height="119" rx="12" fill="#161B22" stroke="#34D399" stroke-opacity="0.35"/>
-    <text x="16" y="26" class="k" fill="#34D399">PILLAR 04 · ERP &amp; SYSTEMS</text>
-    <text x="16" y="50" class="h">ERP &amp; Process Modeling</text>
-    <text x="16" y="72" class="p">EOQ inventory optimization, ABC</text>
-    <text x="16" y="89" class="p">analysis &amp; UML/ERD blueprints</text>
-    <text x="16" y="108" class="k" fill="#64748B">UML · BPMN · ERP WORKFLOWS</text>
+    <text x="16" y="26" class="k" fill="#34D399">PILLAR 04 · ANALYSIS &amp; DESIGN</text>
+    <text x="16" y="50" class="h">Process &amp; UI Architecture</text>
+    <text x="16" y="72" class="p">Relational DB design, UML/ERD</text>
+    <text x="16" y="89" class="p">blueprints &amp; team leadership</text>
+    <text x="16" y="108" class="k" fill="#64748B">FIGMA · DRAW.IO · UML / ERD</text>
   </g>
 </svg>
