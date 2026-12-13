@@ -48,7 +48,7 @@
   <text x="324" y="242" text-anchor="start" class="axis-lbl">SQL &amp; Data Model</text>
   <text x="324" y="257" text-anchor="start" class="axis-pct">88%</text>
 
-  <text x="230" y="314" text-anchor="middle" class="axis-lbl">BI &amp; Decision Support <tspan class="axis-pct">90%</tspan></text>
+  <text x="230" y="314" text-anchor="middle" class="axis-lbl">Decision Support &amp; Cyber <tspan class="axis-pct">90%</tspan></text>
 
   <text x="136" y="242" text-anchor="end" class="axis-lbl">ERP &amp; BPM Flows</text>
   <text x="136" y="257" text-anchor="end" class="axis-pct">86%</text>

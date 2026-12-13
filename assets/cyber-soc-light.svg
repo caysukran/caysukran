@@ -83,7 +83,7 @@
   <text x="344" y="180" class="term-tag-y">[📐] Systems Design</text>
   <text x="530" y="180" class="term-ok">Relational SQL, Process Flows, Figma &amp; draw.io</text>
   <text x="344" y="204" class="term-cmd">sukran@mis-cyber-lab:~$ <tspan style="fill:#059669;">ready_for_impact</tspan></text>
-  <rect x="615" y="192" width="8" height="14" fill="#0284C7">
+  <rect x="640" y="192" width="8" height="14" fill="#0284C7">
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>
 
