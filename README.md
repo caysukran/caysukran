@@ -14,7 +14,7 @@
   <img src="https://komarev.com/ghpvc/?username=caysukran&color=0284c7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
   <a href="https://github.com/caysukran?tab=repositories"><img src="https://img.shields.io/badge/FOCUS-MIS%20%26%20SOFTWARE%20ARCHITECTURE-4F46E5?style=for-the-badge" alt="Focus" /></a>
   <a href="mailto:caysukran16@gmail.com"><img src="https://img.shields.io/badge/CONTACT-GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://www.linkedin.com"><img src="https://img.shields.io/badge/CONNECT-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/Caysukran"><img src="https://img.shields.io/badge/CONNECT-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 </div>
