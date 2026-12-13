@@ -30,37 +30,32 @@
 
   <style>
     .title { font: 800 38px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; fill: #F8FAFC; letter-spacing: -0.5px; }
-    .badge-top { font: 600 11.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #38BDF8; letter-spacing: 1.6px; }
-    .subtitle { font: 500 16px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #CBD5E1; }
+    .badge-top { font: 600 11px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #38BDF8; letter-spacing: 1.5px; }
+    .subtitle { font: 500 15.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #CBD5E1; }
     .pill-text { font: 600 12px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #E2E8F0; }
     .node-label { font: 600 10.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #94A3B8; }
-    .metric-val { font: 700 18px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #F8FAFC; }
+    .metric-val { font: 700 13px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
     .metric-lbl { font: 500 10.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #94A3B8; }
     @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-    @keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    @keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
     .pulse-dot { animation: pulse 2.4s ease-in-out infinite; }
     .float-card { animation: floatSlow 5s ease-in-out infinite; }
   </style>
 
-  <!-- Base Canvas -->
   <rect width="960" height="280" rx="20" fill="url(#bgGrad)"/>
   <rect width="960" height="280" rx="20" fill="url(#grid)"/>
   <rect width="960" height="280" rx="20" fill="url(#orb1)"/>
   <rect width="960" height="280" rx="20" fill="url(#orb2)"/>
   <rect x="1" y="1" width="958" height="278" rx="19" fill="none" stroke="url(#cardStroke)" stroke-width="1.5"/>
 
-  <!-- Top Accent Line -->
   <rect x="44" y="34" width="6" height="6" rx="3" fill="#34D399" class="pulse-dot"/>
   <text x="58" y="41" class="badge-top">MANAGEMENT INFORMATION SYSTEMS · SOFTWARE &amp; DATA ARCHITECTURE</text>
 
-  <!-- Main Heading -->
   <text x="44" y="96" class="title">Şükran Çay</text>
   <rect x="44" y="110" width="140" height="4" rx="2" fill="url(#accentGrad)"/>
 
-  <!-- Subtitle -->
   <text x="44" y="144" class="subtitle">Bridging Business Strategy, Enterprise Backend Systems &amp; Decision Intelligence</text>
 
-  <!-- Domain Pills -->
   <g transform="translate(44, 168)">
     <rect x="0" y="0" width="166" height="30" rx="15" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.45"/>
     <circle cx="16" cy="15" r="4" fill="#38BDF8"/>
@@ -75,43 +70,37 @@
     <text x="392" y="19" class="pill-text">Data &amp; ERP Workflows</text>
   </g>
 
-  <!-- Footer Location / Status -->
   <text x="44" y="236" class="node-label">📍 Hatay, Türkiye   ·   ⚡ TypeScript · SQL · Python · Systems Analysis (UML / BPMN)</text>
 
-  <!-- Right Side Architecture Mini-Diagram Card -->
-  <g transform="translate(635, 36)" class="float-card">
-    <rect x="0" y="0" width="285" height="208" rx="16" fill="#0F172A" fill-opacity="0.82" stroke="#334155" stroke-width="1.2"/>
-    <text x="20" y="28" class="badge-top" style="font-size:10px; fill:#94A3B8;">MIS ARCHITECTURE PIPELINE</text>
+  <g transform="translate(635, 36)">
+    <g class="float-card">
+      <rect x="0" y="0" width="285" height="208" rx="16" fill="#0F172A" fill-opacity="0.88" stroke="#334155" stroke-width="1.2"/>
+      <text x="20" y="28" class="badge-top" style="font-size:10px; fill:#94A3B8;">MIS ARCHITECTURE PIPELINE</text>
 
-    <!-- Node 1 -->
-    <rect x="20" y="44" width="114" height="52" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.5"/>
-    <text x="32" y="66" class="metric-val" style="font-size:13px; fill:#38BDF8;">01 · Systems</text>
-    <text x="32" y="83" class="metric-lbl">UML · ERD · Rules</text>
+      <rect x="20" y="44" width="114" height="52" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.5"/>
+      <text x="32" y="66" class="metric-val" fill="#38BDF8">01 · Systems</text>
+      <text x="32" y="83" class="metric-lbl">UML · ERD · Rules</text>
 
-    <!-- Node 2 -->
-    <rect x="151" y="44" width="114" height="52" rx="10" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.5"/>
-    <text x="163" y="66" class="metric-val" style="font-size:13px; fill:#818CF8;">02 · Backend</text>
-    <text x="163" y="83" class="metric-lbl">APIs · ACID · SQL</text>
+      <rect x="151" y="44" width="114" height="52" rx="10" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.5"/>
+      <text x="163" y="66" class="metric-val" fill="#818CF8">02 · Backend</text>
+      <text x="163" y="83" class="metric-lbl">APIs · ACID · SQL</text>
 
-    <!-- Connector Lines -->
-    <line x1="134" y1="70" x2="151" y2="70" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="3,2"/>
-    <line x1="208" y1="96" x2="208" y2="116" stroke="#818CF8" stroke-width="1.5" stroke-dasharray="3,2"/>
-    <line x1="77" y1="96" x2="77" y2="116" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <line x1="134" y1="70" x2="151" y2="70" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <line x1="208" y1="96" x2="208" y2="116" stroke="#818CF8" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <line x1="77" y1="96" x2="77" y2="116" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="3,2"/>
 
-    <!-- Node 3 -->
-    <rect x="20" y="116" width="114" height="52" rx="10" fill="#1E293B" stroke="#C084FC" stroke-opacity="0.5"/>
-    <text x="32" y="138" class="metric-val" style="font-size:13px; fill:#C084FC;">03 · Analytics</text>
-    <text x="32" y="155" class="metric-lbl">RFM · Churn · KPI</text>
+      <rect x="20" y="116" width="114" height="52" rx="10" fill="#1E293B" stroke="#C084FC" stroke-opacity="0.5"/>
+      <text x="32" y="138" class="metric-val" fill="#C084FC">03 · Analytics</text>
+      <text x="32" y="155" class="metric-lbl">RFM · Churn · KPI</text>
 
-    <!-- Node 4 -->
-    <rect x="151" y="116" width="114" height="52" rx="10" fill="#1E293B" stroke="#34D399" stroke-opacity="0.5"/>
-    <text x="163" y="138" class="metric-val" style="font-size:13px; fill:#34D399;">04 · Strategy</text>
-    <text x="163" y="155" class="metric-lbl">BI · DSS · ROI</text>
+      <rect x="151" y="116" width="114" height="52" rx="10" fill="#1E293B" stroke="#34D399" stroke-opacity="0.5"/>
+      <text x="163" y="138" class="metric-val" fill="#34D399">04 · Strategy</text>
+      <text x="163" y="155" class="metric-lbl">BI · DSS · ROI</text>
 
-    <line x1="134" y1="142" x2="151" y2="142" stroke="#C084FC" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <line x1="134" y1="142" x2="151" y2="142" stroke="#C084FC" stroke-width="1.5" stroke-dasharray="3,2"/>
 
-    <!-- Bottom bar -->
-    <rect x="20" y="182" width="245" height="8" rx="4" fill="#1E293B"/>
-    <rect x="20" y="182" width="215" height="8" rx="4" fill="url(#accentGrad)"/>
+      <rect x="20" y="182" width="245" height="8" rx="4" fill="#1E293B"/>
+      <rect x="20" y="182" width="215" height="8" rx="4" fill="url(#accentGrad)"/>
+    </g>
   </g>
 </svg>
