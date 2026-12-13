@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 155" width="960" height="155" role="img" aria-label="MIS 4-Pillar Discipline Matrix">
+  <style>
+    .h { font: 700 13.5px 'Segoe UI', -apple-system, sans-serif; fill: #F8FAFC; }
+    .p { font: 400 11.5px 'Segoe UI', -apple-system, sans-serif; fill: #94A3B8; }
+    .k { font: 700 10px 'Segoe UI', -apple-system, sans-serif; letter-spacing: 1.2px; }
+  </style>
+  <rect width="960" height="155" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Card 1 -->
+  <g transform="translate(18, 18)">
+    <rect width="218" height="119" rx="12" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <text x="16" y="26" class="k" fill="#38BDF8">PILLAR 01 · BACKEND RULES</text>
+    <text x="16" y="50" class="h">Atomic Business Engines</text>
+    <text x="16" y="72" class="p">Quota rules, anti-double-spend</text>
+    <text x="16" y="89" class="p">transactions &amp; clean REST APIs</text>
+    <text x="16" y="108" class="k" fill="#64748B">TYPESCRIPT · PRISMA · SQL</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(253, 18)">
+    <rect width="218" height="119" rx="12" fill="#161B22" stroke="#818CF8" stroke-opacity="0.35"/>
+    <text x="16" y="26" class="k" fill="#818CF8">PILLAR 02 · DECISION SUPPORT</text>
+    <text x="16" y="50" class="h">Executive BI &amp; KPI Pulse</text>
+    <text x="16" y="72" class="p">Real-time executive dashboards,</text>
+    <text x="16" y="89" class="p">what-if simulations &amp; alerts</text>
+    <text x="16" y="108" class="k" fill="#64748B">DSS · BI · DATA VISUALIZATION</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(488, 18)">
+    <rect width="218" height="119" rx="12" fill="#161B22" stroke="#C084FC" stroke-opacity="0.35"/>
+    <text x="16" y="26" class="k" fill="#C084FC">PILLAR 03 · DATA ANALYTICS</text>
+    <text x="16" y="50" class="h">Churn &amp; RFM Intelligence</text>
+    <text x="16" y="72" class="p">Customer retention scoring, SQL</text>
+    <text x="16" y="89" class="p">warehousing &amp; ROI modeling</text>
+    <text x="16" y="108" class="k" fill="#64748B">PYTHON · SQL · COHORT / RFM</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(723, 18)">
+    <rect width="218" height="119" rx="12" fill="#161B22" stroke="#34D399" stroke-opacity="0.35"/>
+    <text x="16" y="26" class="k" fill="#34D399">PILLAR 04 · ERP &amp; SYSTEMS</text>
+    <text x="16" y="50" class="h">ERP &amp; Process Modeling</text>
+    <text x="16" y="72" class="p">EOQ inventory optimization, ABC</text>
+    <text x="16" y="89" class="p">analysis &amp; UML/ERD blueprints</text>
+    <text x="16" y="108" class="k" fill="#64748B">UML · BPMN · ERP WORKFLOWS</text>
+  </g>
+</svg>

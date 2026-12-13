@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="Şükran Çay - Management Information Systems">
+  <defs>
+    <linearGradient id="bgGradL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#F5F3FF"/>
+    </linearGradient>
+    <linearGradient id="accentGradL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#9333EA"/>
+    </linearGradient>
+    <pattern id="gridL" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#CBD5E1" stroke-width="0.7" stroke-opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .title { font: 800 38px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; fill: #0F172A; letter-spacing: -0.5px; }
+    .badge-top { font: 700 11.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #0284C7; letter-spacing: 1.6px; }
+    .subtitle { font: 500 16px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #334155; }
+    .pill-text { font: 600 12px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #1E293B; }
+    .node-label { font: 600 10.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #475569; }
+    .metric-val { font: 700 13px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+    .metric-lbl { font: 500 10.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #475569; }
+  </style>
+
+  <rect width="960" height="280" rx="20" fill="url(#bgGradL)"/>
+  <rect width="960" height="280" rx="20" fill="url(#gridL)"/>
+  <rect x="1" y="1" width="958" height="278" rx="19" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <circle cx="47" cy="37" r="3.5" fill="#059669"/>
+  <text x="58" y="41" class="badge-top">MANAGEMENT INFORMATION SYSTEMS · SOFTWARE &amp; DATA ARCHITECTURE</text>
+
+  <text x="44" y="96" class="title">Şükran Çay</text>
+  <rect x="44" y="110" width="140" height="4" rx="2" fill="url(#accentGradL)"/>
+
+  <text x="44" y="144" class="subtitle">Bridging Business Strategy, Enterprise Backend Systems &amp; Decision Intelligence</text>
+
+  <g transform="translate(44, 168)">
+    <rect x="0" y="0" width="166" height="30" rx="15" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.4"/>
+    <circle cx="16" cy="15" r="4" fill="#0284C7"/>
+    <text x="28" y="19" class="pill-text">Backend &amp; Rule Engines</text>
+
+    <rect x="178" y="0" width="174" height="30" rx="15" fill="#FFFFFF" stroke="#4F46E5" stroke-opacity="0.4"/>
+    <circle cx="194" cy="15" r="4" fill="#4F46E5"/>
+    <text x="206" y="19" class="pill-text">Decision Support &amp; BI</text>
+
+    <rect x="364" y="0" width="176" height="30" rx="15" fill="#FFFFFF" stroke="#9333EA" stroke-opacity="0.4"/>
+    <circle cx="380" cy="15" r="4" fill="#9333EA"/>
+    <text x="392" y="19" class="pill-text">Data &amp; ERP Workflows</text>
+  </g>
+
+  <text x="44" y="236" class="node-label">📍 Hatay, Türkiye   ·   ⚡ TypeScript · SQL · Python · Systems Analysis (UML / BPMN)</text>
+
+  <g transform="translate(635, 36)">
+    <rect x="0" y="0" width="285" height="208" rx="16" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="20" y="28" class="badge-top" style="font-size:10px; fill:#64748B;">MIS ARCHITECTURE PIPELINE</text>
+
+    <rect x="20" y="44" width="114" height="52" rx="10" fill="#F8FAFC" stroke="#0284C7" stroke-opacity="0.45"/>
+    <text x="32" y="66" class="metric-val" fill="#0284C7">01 · Systems</text>
+    <text x="32" y="83" class="metric-lbl">UML · ERD · Rules</text>
+
+    <rect x="151" y="44" width="114" height="52" rx="10" fill="#F8FAFC" stroke="#4F46E5" stroke-opacity="0.45"/>
+    <text x="163" y="66" class="metric-val" fill="#4F46E5">02 · Backend</text>
+    <text x="163" y="83" class="metric-lbl">APIs · ACID · SQL</text>
+
+    <line x1="134" y1="70" x2="151" y2="70" stroke="#0284C7" stroke-width="1.5" stroke-dasharray="3,2"/>
+    <line x1="208" y1="96" x2="208" y2="116" stroke="#4F46E5" stroke-width="1.5" stroke-dasharray="3,2"/>
+    <line x1="77" y1="96" x2="77" y2="116" stroke="#0284C7" stroke-width="1.5" stroke-dasharray="3,2"/>
+
+    <rect x="20" y="116" width="114" height="52" rx="10" fill="#F8FAFC" stroke="#9333EA" stroke-opacity="0.45"/>
+    <text x="32" y="138" class="metric-val" fill="#9333EA">03 · Analytics</text>
+    <text x="32" y="155" class="metric-lbl">RFM · Churn · KPI</text>
+
+    <rect x="151" y="116" width="114" height="52" rx="10" fill="#F8FAFC" stroke="#059669" stroke-opacity="0.45"/>
+    <text x="163" y="138" class="metric-val" fill="#059669">04 · Strategy</text>
+    <text x="163" y="155" class="metric-lbl">BI · DSS · ROI</text>
+
+    <line x1="134" y1="142" x2="151" y2="142" stroke="#9333EA" stroke-width="1.5" stroke-dasharray="3,2"/>
+
+    <rect x="20" y="182" width="245" height="8" rx="4" fill="#E2E8F0"/>
+    <rect x="20" y="182" width="215" height="8" rx="4" fill="url(#accentGradL)"/>
+  </g>
+</svg>
